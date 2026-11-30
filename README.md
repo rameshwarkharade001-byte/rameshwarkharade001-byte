@@ -1,3 +1,12 @@
+### #1 Flagship Startup — [Veltrix AI Cloud](https://veltrixclaud.vercel.app)
+<p align="center">
+  <a href="https://veltrixclaud.vercel.app"><img src="https://raw.githubusercontent.com/rameshwarkharade001-byte/veltrix/main/assets/veltrix-banner.svg" alt="Veltrix AI Cloud" width="100%" /></a>
+</p>
+
+> **Zero-Trust AI Firewall, Bi-Directional PII/Secret Redactor (+91, PAN, Aadhaar, Keys), Semantic Cost Cache & Multi-Model Failover Gateway** — Pure Zero-Dependency Node.js + Supabase + Vercel Edge.
+> **[Live Portal](https://veltrixclaud.vercel.app)** · **[Source & Architecture](https://github.com/rameshwarkharade001-byte/veltrix)**
+
+---
 <div align="center">
 
 <!-- Live Animated 3D Cyber Gyroscope & Laser-Scan Hero -->
